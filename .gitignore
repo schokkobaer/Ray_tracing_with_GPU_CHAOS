@@ -1,0 +1,19 @@
+# Visual Studio local settings and caches
+.vs/
+*.suo
+*.user
+
+# Generated build directories
+out/
+build/
+
+# CMake and Ninja generated files
+CMakeUserPresets.json
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+compile_commands.json
+build.ninja
+.ninja_deps
+.ninja_log
