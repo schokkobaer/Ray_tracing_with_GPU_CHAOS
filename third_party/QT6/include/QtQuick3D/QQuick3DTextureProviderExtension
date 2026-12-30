@@ -1,0 +1,1 @@
+#include <QtQuick3D/qquick3dtextureproviderextension.h> // IWYU pragma: export

@@ -1,0 +1,13 @@
+#ifndef QT_QTQUICK3D_MODULE_H
+#define QT_QTQUICK3D_MODULE_H
+#include <QtQuick3D/QtQuick3DDepends>
+#include <QtQuick3D/qtquick3dglobal.h>
+#include <QtQuick3D/qquick3d.h>
+#include <QtQuick3D/qquick3dgeometry.h>
+#include <QtQuick3D/qquick3dinstancing.h>
+#include <QtQuick3D/qquick3dobject.h>
+#include <QtQuick3D/qquick3drenderextensions.h>
+#include <QtQuick3D/qquick3dtexturedata.h>
+#include <QtQuick3D/qquick3dtextureproviderextension.h>
+#include <QtQuick3D/qtquick3dversion.h>
+#endif

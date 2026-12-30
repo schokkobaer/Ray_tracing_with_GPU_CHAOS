@@ -1,0 +1,1 @@
+#include <QtQuick3DParticles/qtquick3dparticlesversion.h> // IWYU pragma: export

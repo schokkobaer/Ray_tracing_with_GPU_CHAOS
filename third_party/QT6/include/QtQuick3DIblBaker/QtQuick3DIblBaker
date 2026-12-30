@@ -1,0 +1,5 @@
+#ifndef QT_QTQUICK3DIBLBAKER_MODULE_H
+#define QT_QTQUICK3DIBLBAKER_MODULE_H
+#include <QtQuick3DIblBaker/QtQuick3DIblBakerDepends>
+#include <QtQuick3DIblBaker/qtquick3diblbakerversion.h>
+#endif

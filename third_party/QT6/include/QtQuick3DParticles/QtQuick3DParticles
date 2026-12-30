@@ -1,0 +1,6 @@
+#ifndef QT_QTQUICK3DPARTICLES_MODULE_H
+#define QT_QTQUICK3DPARTICLES_MODULE_H
+#include <QtQuick3DParticles/QtQuick3DParticlesDepends>
+#include <QtQuick3DParticles/qtquick3dparticlesglobal.h>
+#include <QtQuick3DParticles/qtquick3dparticlesversion.h>
+#endif

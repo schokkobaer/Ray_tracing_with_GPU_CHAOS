@@ -1,0 +1,6 @@
+#ifndef QT_QTQUICKTIMELINEBLENDTREES_MODULE_H
+#define QT_QTQUICKTIMELINEBLENDTREES_MODULE_H
+#include <QtQuickTimelineBlendTrees/QtQuickTimelineBlendTreesDepends>
+#include <QtQuickTimelineBlendTrees/qtquicktimelineblendtreesglobal.h>
+#include <QtQuickTimelineBlendTrees/qtquicktimelineblendtreesversion.h>
+#endif

@@ -1,0 +1,1 @@
+#include <QtQuick3D/qquick3dgeometry.h> // IWYU pragma: export

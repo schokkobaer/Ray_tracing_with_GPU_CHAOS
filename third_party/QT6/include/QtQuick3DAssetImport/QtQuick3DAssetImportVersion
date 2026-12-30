@@ -1,0 +1,1 @@
+#include <QtQuick3DAssetImport/qtquick3dassetimportversion.h> // IWYU pragma: export
